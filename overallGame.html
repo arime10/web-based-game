@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="overallGame.css">
+</head>
+<body>
+    <div id="upper">
+        <div class="info">
+          <img id="fctext" src="text.png" onclick="openModChoose2()">
+          <img id="fclogo" src="logo.png">
+        </div>
+    </div>  
+    <hr id="cizgi">
+    <div id="lower">
+        <div class="result-container">
+            <div id="player1" class="player"></div>
+            <div id="vs">VS</div>
+            <div id="player2" class="player"></div>
+        </div>
+        <div class="options">
+            <button onclick="checkAnswer('higher')">Yüksek</button>
+            <button onclick="checkAnswer('lower')">Düşük</button>
+            <button onclick="checkAnswer('same')">Aynı</button>
+        </div>
+        <div class="game-message" id="game-message"></div>
+        <div id="score">Doğru: 0 / Yanlış: 0</div>
+    </div>
+<script>
+    function openModChoose2() {
+            window.location.href = 'main.html';
+        }
+</script>
+    <script src="overallGame.js"></script> 
+</body>
+</html>

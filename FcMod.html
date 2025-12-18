@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="FutMod.css">
+    <script src="FcMod.js"></script> 
+</head>
+<body>
+    
+
+    <div id="upper">
+        <div class="info">
+          <img id="fctext"src="text.png" onclick="openModChoose2()">
+          <div class="player-info">
+            <div class="player-name">Oyuncu: </div>
+            <div class="remaining-time">Kalan Süre: <span id="remaining-time">10</span> saniye</div>
+            <div class="round-count">Kalan Oyuncu: <span id="remaining-players">25</span></div>
+            <div id="skip-round-box" class="box">Atla</div>
+        </div>
+    </div>
+
+          <img id="fclogo" src="logo.png" >
+        </div>
+    </div>  
+    <hr id="cizgi">
+    <div id="lower">
+        <div id="boxes-container"></div>
+    </div>
+       
+    <script>
+         function openModChoose2() {
+            window.location.href = 'main.html';
+        }
+    </script>
+
+
+</body>
+</html>

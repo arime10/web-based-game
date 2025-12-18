@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Guessing Game</title>
+    <link rel="stylesheet" href="overallGame.css">
+</head>
+<body>
+    <div id="upper">
+        <div class="info">
+          <img id="fctext" src="text.png" onclick="openModChoose2()">
+          <img id="fclogo" src="logo.png">
+        </div>
+    </div>  
+    <hr id="cizgi">
+    <div id="lower">
+        <div id="player-info">
+            <div id="country-team-images">
+                <img id="country-image" src="" alt="Country Flag">
+                <img id="team-image" src="" alt="Team Logo">
+            </div>
+            <p id="nationality"></p>
+            <p id="team"></p>
+            <p id="position"></p>
+            <p id="prefoot"></p>
+            <p id="birth"></p>
+        </div>
+        <div id="input-area">
+            <input type="text" id="player-name" placeholder="Oyuncunun adını yazınız">
+            <button onclick="submitGuess()">Onayla</button>
+        </div>
+        <p id="message"></p>
+        <p id="lives"></p>
+    </div>
+<script src="guessGame.js"></script> 
+
+<script>
+    function openModChoose2() {
+       window.location.href = 'main.html';
+   }
+</script>
+</body>
+</html>
